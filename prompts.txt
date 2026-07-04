@@ -1,0 +1,34 @@
+First Prompt:
+hi chatgpt, how are you doing today? I am a new web developer, Kindly assist me build a responsive Personal Portfolio Site, let my photo appear  on the  header section and also hero section. Make the site a one-pager and let it be interactive. 
+Make a provision for my an ATS-Compliant Resume / CV to be downloadable and link it to the hero section of my site. 
+Add comments to all the codes for better understanding for other web developers who may have acess to my code. Include projects I have completed and let each project have its own card box. Each card box should show a high level summary of what the project set out to solve It should also show how I went about it from the design of the project to coding to delivery. There should be a footer , let the footer and the menu be sticky and include the following menu options: Home, About Projects and Contact on the menu bar. Using HTML and CSS in VScode. Now build it part by part part 1: index.html(first half) Part 2: index.html (second half) Part 3: style.css (first half) Part 4: style.css (second half). Thank you
+
+Part 1 second prompt: – index.html
+HTML5 document structure
+Sticky navigation
+Header
+Hero section
+About section
+Skills section
+Statistics section.
+Part 2 – index.html (continued)
+
+Projects section (professional project cards)
+Resume/CV section
+Testimonials
+Contact section
+Sticky footer
+Part 3 – style.css
+
+Global styles
+Responsive layout
+Navigation
+Hero
+About
+Skills
+Cards
+Footer
+Media queries
+Hover effects
+Professional animations
+All comments included

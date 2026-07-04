@@ -1,0 +1,21 @@
+Personal-Portfolio/
+│
+├── index.html
+│
+├── css/
+│      style.css
+│
+├── images/
+│      ifeanyi.jpg
+│      hero-image.jpg
+│      about.jpg
+│      project1.jpg
+│      project2.jpg
+│      project3.jpg
+│      project4.jpg
+│      project5.jpg
+│
+├── document/
+│      Ifeanyi-Nnamani-Resume.pdf
+│
+└
