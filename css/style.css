@@ -87,11 +87,13 @@ line-height:1.7;/*applies 1.7 line height*/
 
 /*===================IMAGES==============*/
 
-img{
+.hero-image img{
 
 max-width:100%;/*applies 100% max-width for the images*/
 
 display:block;/*applies block display for image*/
+filter: drop-shadow(0.4px 20px
+ rgba(65, 158,245,0.922));
 
 }
 
@@ -455,6 +457,9 @@ flex:1;
 border-radius:20px;
 
 box-shadow:var(--shadow);
+filter: drop-shadow(0.4px 20px
+ rgba(65, 158,245,0.922));
+
 
 }
 
